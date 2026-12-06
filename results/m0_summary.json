@@ -1,0 +1,45 @@
+{
+ "model": "m0",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "val_mae_each_seed": [
+  153.01,
+  153.42,
+  154.44
+ ],
+ "val_mae_mean": 153.62,
+ "val_mae_std": 0.74,
+ "val_rmse_mean": 215.6,
+ "train_mae_mean": 111.63,
+ "val_mae_per_horizon_mean": [
+  137.8,
+  150.8,
+  157.3,
+  159.4,
+  162.7
+ ],
+ "best_epochs": [
+  46,
+  31,
+  34
+ ],
+ "mean_val_load": 2242.4,
+ "references_on_val": {
+  "repeat_last_minute": {
+   "val_mae": 187.07,
+   "val_rmse": 261.34
+  },
+  "train_mean": {
+   "val_mae": 1347.53,
+   "val_rmse": 1754.33
+  },
+  "same_time_yesterday": {
+   "val_mae": 255.36,
+   "val_rmse": 358.35
+  }
+ },
+ "note": "Validation only. Test set not used."
+}

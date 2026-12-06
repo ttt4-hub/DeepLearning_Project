@@ -1,0 +1,94 @@
+{
+ "raw_requests": 16803695,
+ "raw_first": "2024-05-10 00:00:00.009930",
+ "raw_last": "2024-05-16 23:59:59.929501",
+ "raw_missing_values": 0,
+ "raw_exact_duplicate_rows": 0,
+ "raw_sorted_by_time": true,
+ "raw_zero_context_tokens": 0,
+ "raw_zero_generated_tokens": 0,
+ "raw_ContextTokens_median": 1930.0,
+ "raw_ContextTokens_p99": 7685.0,
+ "raw_ContextTokens_max": 7743,
+ "raw_GeneratedTokens_median": 8.0,
+ "raw_GeneratedTokens_p99": 271.0,
+ "raw_GeneratedTokens_max": 5000,
+ "minutes": 10080,
+ "empty_minutes": 0,
+ "requests_after_aggregation": 16803695,
+ "minutes_with_duplicated_timestamp": 0,
+ "regular_1min_grid": true,
+ "splits": {
+  "train": {
+   "first_minute": "2024-05-10 00:00:00",
+   "last_minute": "2024-05-14 21:35:00",
+   "row_start": 0,
+   "row_end_exclusive": 7056,
+   "minutes": 7056,
+   "days": 4.9,
+   "req_mean": 1446.1,
+   "req_std": 1327.4,
+   "req_min": 74,
+   "req_max": 5884
+  },
+  "val": {
+   "first_minute": "2024-05-14 21:36:00",
+   "last_minute": "2024-05-15 22:47:00",
+   "row_start": 7056,
+   "row_end_exclusive": 8568,
+   "minutes": 1512,
+   "days": 1.05,
+   "req_mean": 2243.6,
+   "req_std": 1562.2,
+   "req_min": 322,
+   "req_max": 5674
+  },
+  "test": {
+   "first_minute": "2024-05-15 22:48:00",
+   "last_minute": "2024-05-16 23:59:00",
+   "row_start": 8568,
+   "row_end_exclusive": 10080,
+   "minutes": 1512,
+   "days": 1.05,
+   "req_mean": 2121.6,
+   "req_std": 1465.1,
+   "req_min": 325,
+   "req_max": 5395
+  }
+ },
+ "windows": {
+  "input_minutes": 30,
+  "horizon_minutes": 5,
+  "train": 7022,
+  "val": 1508,
+  "test": 1508
+ },
+ "week_mean_req_per_min": 1667.0,
+ "leakage_check": {
+  "last_train_target_row": 7055,
+  "first_val_target_row": 7056,
+  "last_val_target_row": 8567,
+  "first_test_target_row": 8568,
+  "no_target_overlap": true,
+  "normalisation_uses_train_only": true
+ },
+ "weekday_by_split": {
+  "train": [
+   "Friday",
+   "Monday",
+   "Saturday",
+   "Sunday",
+   "Tuesday"
+  ],
+  "val": [
+   "Tuesday",
+   "Wednesday"
+  ],
+  "test": [
+   "Thursday",
+   "Wednesday"
+  ]
+ },
+ "autocorr_lag1": 0.991,
+ "autocorr_lag1440_one_day": 0.744
+}

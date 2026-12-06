@@ -1,0 +1,20 @@
+{
+ "train": {
+  "first_minute": "2024-05-10 00:00:00",
+  "last_minute": "2024-05-14 21:35:00",
+  "row_start": 0,
+  "row_end_exclusive": 7056
+ },
+ "val": {
+  "first_minute": "2024-05-14 21:36:00",
+  "last_minute": "2024-05-15 22:47:00",
+  "row_start": 7056,
+  "row_end_exclusive": 8568
+ },
+ "test": {
+  "first_minute": "2024-05-15 22:48:00",
+  "last_minute": "2024-05-16 23:59:00",
+  "row_start": 8568,
+  "row_end_exclusive": 10080
+ }
+}
