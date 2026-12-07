@@ -35,3 +35,18 @@ The test set is not used until the final evaluation.
 
 ## Hardware
 Intel Core i7-1165G7 laptop CPU, 1 thread for latency, PyTorch 2.9.1. Training M0 takes about 1 minute per seed.
+
+
+
+## Item 3 – M1, M2 and ablation (validation only)
+
+| Step | Command | Output |
+|---|---|---|
+| 1. M1 overfit test | `python train.py --model m1 --overfit_test` | `results/m1_overfit_test.json` |
+| 2. Train M1 (3 seeds) | `python train.py --model m1 --seeds 42 43 44` | `results/m1_summary.json` |
+| 3. Make + evaluate M2 (INT8) | `python eval_m2.py` | `results/m2_summary.json` |
+| 4. Cost of each model | `python profile_model.py --model m1 --ckpt checkpoints/m1_seed42.pt --int8` | `results/*_cost.json` |
+| 5. Fair latency, quantization ablation, long overfit test | `python item3_experiment.py` | `results/item3_*.json` |
+| 6. Figures | `python make_item3_figures.py` | `figures/item3_tradeoff.pdf`, `figures/item3_ablation.pdf` |
+
+Latency: Intel i7-1165G7, 1 thread, PyTorch 2.9.1, all models timed in the same session in 5 alternating rounds.
