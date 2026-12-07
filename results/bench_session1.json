@@ -1,0 +1,135 @@
+{
+ "session": 1,
+ "engine": "onednn",
+ "torch": "2.9.1+cpu",
+ "threads": 1,
+ "rounds": 5,
+ "runs_per_round": 200,
+ "warmup": 100,
+ "latency": {
+  "M0": {
+   "1": {
+    "median_ms": 0.793,
+    "iqr_ms": 0.233
+   },
+   "8": {
+    "median_ms": 0.977,
+    "iqr_ms": 0.345
+   },
+   "16": {
+    "median_ms": 1.058,
+    "iqr_ms": 0.363
+   },
+   "64": {
+    "median_ms": 1.615,
+    "iqr_ms": 0.568
+   }
+  },
+  "M1": {
+   "1": {
+    "median_ms": 0.816,
+    "iqr_ms": 0.147
+   },
+   "8": {
+    "median_ms": 1.029,
+    "iqr_ms": 0.355
+   },
+   "16": {
+    "median_ms": 1.111,
+    "iqr_ms": 0.383
+   },
+   "64": {
+    "median_ms": 1.714,
+    "iqr_ms": 0.606
+   }
+  },
+  "M2": {
+   "1": {
+    "median_ms": 1.342,
+    "iqr_ms": 0.353
+   },
+   "8": {
+    "median_ms": 2.25,
+    "iqr_ms": 0.77
+   },
+   "16": {
+    "median_ms": 2.223,
+    "iqr_ms": 0.782
+   },
+   "64": {
+    "median_ms": 2.791,
+    "iqr_ms": 1.006
+   }
+  }
+ },
+ "profile": {
+  "M1": [
+   {
+    "op": "aten::gru",
+    "share_of_time": 0.148
+   },
+   {
+    "op": "aten::addmm",
+    "share_of_time": 0.101
+   },
+   {
+    "op": "aten::slice",
+    "share_of_time": 0.095
+   },
+   {
+    "op": "aten::narrow",
+    "share_of_time": 0.095
+   },
+   {
+    "op": "aten::unsafe_split",
+    "share_of_time": 0.079
+   },
+   {
+    "op": "aten::as_strided",
+    "share_of_time": 0.068
+   },
+   {
+    "op": "aten::add_",
+    "share_of_time": 0.058
+   },
+   {
+    "op": "aten::mul_",
+    "share_of_time": 0.038
+   }
+  ],
+  "M2": [
+   {
+    "op": "aten::quantized_gru",
+    "share_of_time": 0.365
+   },
+   {
+    "op": "aten::narrow",
+    "share_of_time": 0.098
+   },
+   {
+    "op": "aten::slice",
+    "share_of_time": 0.066
+   },
+   {
+    "op": "aten::unsafe_split",
+    "share_of_time": 0.059
+   },
+   {
+    "op": "aten::add_",
+    "share_of_time": 0.055
+   },
+   {
+    "op": "aten::aminmax",
+    "share_of_time": 0.048
+   },
+   {
+    "op": "aten::as_strided",
+    "share_of_time": 0.044
+   },
+   {
+    "op": "aten::mul_",
+    "share_of_time": 0.034
+   }
+  ]
+ }
+}

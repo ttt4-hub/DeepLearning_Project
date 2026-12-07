@@ -1,0 +1,210 @@
+{
+ "sessions": 3,
+ "engine": "onednn",
+ "latency_ms": {
+  "M0": {
+   "1": {
+    "session_medians": [
+     0.793,
+     0.799,
+     0.812
+    ],
+    "mean_of_medians": 0.801,
+    "std_of_medians": 0.01
+   },
+   "8": {
+    "session_medians": [
+     0.977,
+     0.97,
+     0.974
+    ],
+    "mean_of_medians": 0.974,
+    "std_of_medians": 0.004
+   },
+   "16": {
+    "session_medians": [
+     1.058,
+     1.06,
+     1.073
+    ],
+    "mean_of_medians": 1.064,
+    "std_of_medians": 0.008
+   },
+   "64": {
+    "session_medians": [
+     1.615,
+     1.638,
+     1.627
+    ],
+    "mean_of_medians": 1.627,
+    "std_of_medians": 0.012
+   }
+  },
+  "M1": {
+   "1": {
+    "session_medians": [
+     0.816,
+     0.819,
+     0.83
+    ],
+    "mean_of_medians": 0.822,
+    "std_of_medians": 0.007
+   },
+   "8": {
+    "session_medians": [
+     1.029,
+     1.007,
+     1.0
+    ],
+    "mean_of_medians": 1.012,
+    "std_of_medians": 0.015
+   },
+   "16": {
+    "session_medians": [
+     1.111,
+     1.127,
+     1.131
+    ],
+    "mean_of_medians": 1.123,
+    "std_of_medians": 0.011
+   },
+   "64": {
+    "session_medians": [
+     1.714,
+     1.753,
+     1.738
+    ],
+    "mean_of_medians": 1.735,
+    "std_of_medians": 0.02
+   }
+  },
+  "M2": {
+   "1": {
+    "session_medians": [
+     1.342,
+     1.352,
+     1.353
+    ],
+    "mean_of_medians": 1.349,
+    "std_of_medians": 0.006
+   },
+   "8": {
+    "session_medians": [
+     2.25,
+     2.181,
+     2.159
+    ],
+    "mean_of_medians": 2.197,
+    "std_of_medians": 0.047
+   },
+   "16": {
+    "session_medians": [
+     2.223,
+     2.264,
+     2.263
+    ],
+    "mean_of_medians": 2.25,
+    "std_of_medians": 0.023
+   },
+   "64": {
+    "session_medians": [
+     2.791,
+     2.791,
+     2.761
+    ],
+    "mean_of_medians": 2.781,
+    "std_of_medians": 0.017
+   }
+  }
+ },
+ "throughput_per_s": {
+  "M0": {
+   "1": 1248,
+   "8": 8216,
+   "16": 15042,
+   "64": 39344
+  },
+  "M1": {
+   "1": 1217,
+   "8": 7905,
+   "16": 14248,
+   "64": 36888
+  },
+  "M2": {
+   "1": 741,
+   "8": 3642,
+   "16": 7111,
+   "64": 23013
+  }
+ },
+ "profile_session1": {
+  "M1": [
+   {
+    "op": "aten::gru",
+    "share_of_time": 0.148
+   },
+   {
+    "op": "aten::addmm",
+    "share_of_time": 0.101
+   },
+   {
+    "op": "aten::slice",
+    "share_of_time": 0.095
+   },
+   {
+    "op": "aten::narrow",
+    "share_of_time": 0.095
+   },
+   {
+    "op": "aten::unsafe_split",
+    "share_of_time": 0.079
+   },
+   {
+    "op": "aten::as_strided",
+    "share_of_time": 0.068
+   },
+   {
+    "op": "aten::add_",
+    "share_of_time": 0.058
+   },
+   {
+    "op": "aten::mul_",
+    "share_of_time": 0.038
+   }
+  ],
+  "M2": [
+   {
+    "op": "aten::quantized_gru",
+    "share_of_time": 0.365
+   },
+   {
+    "op": "aten::narrow",
+    "share_of_time": 0.098
+   },
+   {
+    "op": "aten::slice",
+    "share_of_time": 0.066
+   },
+   {
+    "op": "aten::unsafe_split",
+    "share_of_time": 0.059
+   },
+   {
+    "op": "aten::add_",
+    "share_of_time": 0.055
+   },
+   {
+    "op": "aten::aminmax",
+    "share_of_time": 0.048
+   },
+   {
+    "op": "aten::as_strided",
+    "share_of_time": 0.044
+   },
+   {
+    "op": "aten::mul_",
+    "share_of_time": 0.034
+   }
+  ]
+ }
+}

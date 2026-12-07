@@ -1,0 +1,120 @@
+{
+ "settings": {
+  "seeds": [
+   42,
+   43,
+   44
+  ],
+  "max_epochs": 100,
+  "patience": 10,
+  "lr": 0.001,
+  "batch": 64,
+  "hidden": 64
+ },
+ "results": {
+  "m0_win30": {
+   "val_mae_each_seed": [
+    153.01,
+    153.42,
+    154.44
+   ],
+   "val_mae_mean": 153.62,
+   "val_mae_std": 0.74,
+   "per_horizon_mean": [
+    137.8,
+    150.8,
+    157.3,
+    159.4,
+    162.7
+   ]
+  },
+  "m1_win30": {
+   "val_mae_each_seed": [
+    154.36,
+    155.48,
+    154.56
+   ],
+   "val_mae_mean": 154.8,
+   "val_mae_std": 0.6,
+   "per_horizon_mean": [
+    143.4,
+    152.3,
+    157.5,
+    158.8,
+    161.9
+   ]
+  },
+  "m0_win15": {
+   "val_mae_each_seed": [
+    155.37,
+    156.45,
+    154.45
+   ],
+   "val_mae_mean": 155.42,
+   "val_mae_std": 1.0,
+   "per_horizon_mean": [
+    140.0,
+    152.3,
+    158.7,
+    161.6,
+    164.5
+   ],
+   "train_windows": 7037,
+   "val_windows": 1508
+  },
+  "m1_win15": {
+   "val_mae_each_seed": [
+    155.54,
+    156.53,
+    157.55
+   ],
+   "val_mae_mean": 156.54,
+   "val_mae_std": 1.01,
+   "per_horizon_mean": [
+    143.7,
+    153.5,
+    158.6,
+    162.6,
+    164.3
+   ],
+   "train_windows": 7037,
+   "val_windows": 1508
+  },
+  "m0_win60": {
+   "val_mae_each_seed": [
+    155.82,
+    153.54,
+    155.73
+   ],
+   "val_mae_mean": 155.03,
+   "val_mae_std": 1.29,
+   "per_horizon_mean": [
+    140.1,
+    151.4,
+    158.6,
+    161.1,
+    164.0
+   ],
+   "train_windows": 6992,
+   "val_windows": 1508
+  },
+  "m1_win60": {
+   "val_mae_each_seed": [
+    157.94,
+    156.36,
+    155.27
+   ],
+   "val_mae_mean": 156.52,
+   "val_mae_std": 1.34,
+   "per_horizon_mean": [
+    149.5,
+    154.6,
+    157.5,
+    160.1,
+    160.9
+   ],
+   "train_windows": 6992,
+   "val_windows": 1508
+  }
+ }
+}
