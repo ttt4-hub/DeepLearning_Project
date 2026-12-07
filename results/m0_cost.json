@@ -14,14 +14,14 @@
  "size_kb": 56.4,
  "latency": {
   "batch_1": {
-   "median_ms": 0.795,
-   "iqr_ms": 0.053,
-   "per_sample_ms": 0.7951
+   "median_ms": 0.79,
+   "iqr_ms": 0.098,
+   "per_sample_ms": 0.7902
   },
   "batch_64": {
-   "median_ms": 1.641,
-   "iqr_ms": 0.215,
-   "per_sample_ms": 0.0256
+   "median_ms": 1.773,
+   "iqr_ms": 0.596,
+   "per_sample_ms": 0.0277
   }
  },
  "memory": {

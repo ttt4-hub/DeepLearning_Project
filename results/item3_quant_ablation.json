@@ -1,0 +1,57 @@
+{
+ "M0": {
+  "val_mae_each_seed": [
+   153.01,
+   153.42,
+   154.44
+  ],
+  "val_mae_mean": 153.62,
+  "val_mae_std": 0.73,
+  "val_rmse_mean": 215.6,
+  "size_kb": 56.4
+ },
+ "M1": {
+  "val_mae_each_seed": [
+   154.36,
+   155.48,
+   154.56
+  ],
+  "val_mae_mean": 154.8,
+  "val_mae_std": 0.59,
+  "val_rmse_mean": 217.45,
+  "size_kb": 57.1
+ },
+ "M2 (GRU+linear)": {
+  "val_mae_each_seed": [
+   154.98,
+   156.23,
+   154.99
+  ],
+  "val_mae_mean": 155.4,
+  "val_mae_std": 0.72,
+  "val_rmse_mean": 218.78,
+  "size_kb": 19.4
+ },
+ "M1 + INT8 GRU only": {
+  "val_mae_each_seed": [
+   155.27,
+   156.14,
+   154.86
+  ],
+  "val_mae_mean": 155.42,
+  "val_mae_std": 0.65,
+  "val_rmse_mean": 218.86,
+  "size_kb": 19.3
+ },
+ "M1 + INT8 linear only": {
+  "val_mae_each_seed": [
+   154.31,
+   155.61,
+   154.6
+  ],
+  "val_mae_mean": 154.84,
+  "val_mae_std": 0.68,
+  "val_rmse_mean": 217.56,
+  "size_kb": 57.3
+ }
+}

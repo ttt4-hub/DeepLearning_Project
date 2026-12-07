@@ -1,0 +1,14 @@
+{
+ "m0": {
+  "loss_start": 0.1047,
+  "loss_at_300": 4.69e-06,
+  "loss_at_1000": 6.48e-08,
+  "first_step_below_1e-3": 175
+ },
+ "m1": {
+  "loss_start": 0.0691,
+  "loss_at_300": 0.00894,
+  "loss_at_1000": 9.54e-06,
+  "first_step_below_1e-3": 500
+ }
+}

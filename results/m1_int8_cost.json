@@ -1,0 +1,43 @@
+{
+ "model": "m1_int8",
+ "checkpoint": "checkpoints/m1_seed42.pt",
+ "params_per_block": {
+  "gru": 13440,
+  "score": 65,
+  "head": 325
+ },
+ "params_total": 13830,
+ "macs_per_block": {
+  "gru": 391680,
+  "head": 320,
+  "score": 1920,
+  "weighted_sum": 1920
+ },
+ "macs_total": 395840,
+ "size_kb": 19.4,
+ "latency": {
+  "batch_1": {
+   "median_ms": 1.48,
+   "iqr_ms": 0.562,
+   "per_sample_ms": 1.4802
+  },
+  "batch_64": {
+   "median_ms": 2.812,
+   "iqr_ms": 0.472,
+   "per_sample_ms": 0.0439
+  }
+ },
+ "memory": {
+  "weights_kb": 19.4,
+  "activations_allocated_kb_batch1": 76.3
+ },
+ "val_mae": 154.98,
+ "environment": {
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+cpu",
+  "threads": 1,
+  "warmup_runs": 100,
+  "timed_runs": 1000
+ }
+}

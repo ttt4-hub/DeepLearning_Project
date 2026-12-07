@@ -1,0 +1,8 @@
+{
+ "model": "m1",
+ "batch_size": 32,
+ "steps": 300,
+ "loss_start": 0.0691,
+ "loss_end": 0.012,
+ "passed": false
+}
