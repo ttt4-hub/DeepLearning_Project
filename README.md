@@ -2,6 +2,11 @@
 Does attention help a tiny GRU forecaster of LLM traffic, and does the gain survive INT8 quantization?
 CS4085 Deep Learning, Effat University. Track B. Talh Hossin, Hanan Idris.
 
+
+
+## Video demo
+https://youtube.com/your-video-link
+
 ## Data
 Azure LLM Inference Trace 2024, 1-week code file (16,803,695 requests, May 10-16, 2024).
 Download into `data/`:
